@@ -1,1 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>TrustedForm Test</title>
+</head>
 
+<body>
+
+<h1>TrustedForm Test Form</h1>
+
+<form>
+
+<label>Name:</label><br>
+<input type="text" name="name"><br><br>
+
+<label>Email:</label><br>
+<input type="email" name="email"><br><br>
+
+<label>Phone:</label><br>
+<input type="tel" name="phone"><br><br>
+
+<label>
+<input type="checkbox" required>
+I agree to be contacted regarding my inquiry via phone, SMS, or email.
+</label>
+
+<br><br>
+
+<button type="submit">
+Submit
+</button>
+
+</form>
+
+
+<script type="text/javascript">
+(function() {
+var tf = document.createElement('script');
+tf.type = 'text/javascript';
+tf.async = true;
+tf.src = "https://api.trustedform.com/trustedform.js";
+var s = document.getElementsByTagName('script')[0];
+s.parentNode.insertBefore(tf, s);
+})();
+</script>
+
+</body>
+</html>
